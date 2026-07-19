@@ -1,0 +1,17 @@
+{
+  "name": "高一数学智能练习",
+  "short_name": "数学练习",
+  "description": "AI 驱动的数学智能练习系统",
+  "start_url": "/math_tutor.html",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
